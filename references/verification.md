@@ -29,11 +29,11 @@ These are separate from the base installation. Availability depends on your envi
 
 | Area | Observed in the reference environment |
 | --- | --- |
-| Video | FFmpeg and ffprobe decoded the outputs. PyAV and Pillow extracted a preview. rea-video read the metadata. The local faster-whisper model ran inference on the synthetic clip. Speech accuracy was outside the test. |
+| Video | FFmpeg and ffprobe decoded the outputs. A frame-accurate two-second trim and a subtitle burn-in passed export checks. Video Use packed a synthetic word transcript. PyAV and Pillow extracted a preview. rea-video read the metadata. The local faster-whisper model ran inference on the synthetic clip. Speech accuracy was outside the test. |
 | Motion | HyperFrames and GSAP rendered the sample with Chrome. A separate first prototype raised a nesting warning. |
 | Audio | Earshot generated a shutter. SFXWright registered, checked and placed it and generated cues and credits. The mixer passed with an existing bed and with silent picture. |
-| MCP | Sculta, Hullyeah, Bonedry, Jolteon, BlendRelay and Earshot returned tool lists. Earshot needed the MCP extra. |
+| MCP | Sculta, Hullyeah, Bonedry and Jolteon returned inspection results. Earshot measured a sound after installing its MCP extra. BlendRelay listed a live Blender session and inspected the factory scene. |
 | 3D | Sculta exported a solid. Hullyeah welded the mesh. Bonedry built a two-link slider. Jolteon rendered a still. Blender rendered a factory scene separately. |
 | Hosted tools | Sound returned an effect. Video Understanding returned synthetic frames. ElevenLabs and Kling responded to account checks. |
 
-A server responding to discovery does not prove every operation works. Live BlendRelay scene control was unavailable. Kling generation required credits. Hosted speech, commercial music licensing, other operating systems and live social posting were outside the verified run. Third-party tools and agent integrations may change independently.
+A server responding to discovery does not prove every operation works. The first BlendRelay connection failed with the runtime offline. An isolated session with Blender 5.2.6 and a running gateway passed scene inspection. Kling generation required credits. Hosted speech, commercial music licensing, other operating systems and live social posting were outside the verified run. Third-party tools and agent integrations may change independently.

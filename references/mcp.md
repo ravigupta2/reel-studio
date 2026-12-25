@@ -33,7 +33,7 @@ codex mcp list
 
 If the server reports a missing MCP package, install the MCP extra in the same environment as Earshot. Test with `python -m earshot mcp --tools` before connecting.
 
-Use make for a cue, measure for timing, describe for a rough label and compare for takes. Confirm by ear. A classifier cannot determine license or ownership.
+Use a writable cache directory for the audio environment. For a first test, call measure with the absolute path of a short WAV. Use make for a cue, measure for timing, describe for a rough label and compare for takes. Confirm by ear. A classifier cannot determine license or ownership.
 
 ## 3D servers
 
@@ -71,7 +71,7 @@ Use inspect to read state, eval for a small operation, tx for related changes an
 4. **Jolteon** — Test camera, light and material with one still. CPU rendering is an option. For a source checkout with Rust and Cargo, build with `cargo build --release --bin jolteon --bin jolteon-mcp`. Test a supported saved scene with `jolteon render scene.blend --mode pt --out scene.png`.
 5. **Blender and BlendRelay** — Assemble the scene, animate, inspect and render. Use Blender alone if a specialist server is missing.
 
-Open Blender once. Confirm that the configured executable exists and points to the intended installation. A successful tools/list response only verifies the server. Check the active Blender session separately. A refused connection warrants checking the extension, its connection panel and the server data directory before retrying. With Python 3.11+ and uvx available, run the setup below. Restart Blender, enable the extension, open the viewport sidebar and connect in the BlendRelay tab.
+Open Blender once. Confirm that the configured executable exists and points to the intended installation. A successful tools/list response only verifies the server. Check the active Blender session separately. If the connection is refused, verify the extension is enabled, the runtime is running and Blender and the gateway use the same data directory. The isolated test used Blender 5.2.6. After connecting, list the sessions and inspect the factory scene before editing a project. With Python 3.11+ and uvx available, run the setup below. Restart Blender, enable the extension, open the viewport sidebar and connect in the BlendRelay tab.
 
 ```sh
 uvx blendrelay-mcp setup
