@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env*
+*.mp4
+!examples/sample.mp4
+*.mov
+*.wav
+*.m4a
+*.blend*
+.venv/
+node_modules/
+exports/
+assets/
+private/
+.vscode/
+.idea/
