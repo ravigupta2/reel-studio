@@ -1,9 +1,10 @@
 <img src=".claude-plugin/icon.png" width="88" height="88" alt="Reel Studio icon">
 
-
 # Reel Studio
 
-**Your all-in-one AI workspace for video editing, reverse-engineering Reels, motion graphics, sound design and publishing.**
+[![Reel Studio on Product Hunt](https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1392099&theme=light)](https://www.producthunt.com/products/reel-studio-2?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-reel-studio-4)
+
+**Reel Studio is an open-source Claude plugin and Codex skill for short-form video editing.** Plan Instagram Reels, YouTube Shorts and TikTok videos with timed shot lists, motion graphics and sound cues.
 
 Bring a raw clip, a rough idea or a creator’s Reel you want to study. Reel Studio helps you work out what makes the edit work, build your own version from original footage and check the finished file before it goes live.
 
