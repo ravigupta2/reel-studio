@@ -103,7 +103,11 @@ Then give your agent this brief.
 
 [Full reference workflow](references/reference-video.md)
 
-## Three more ways to use it
+## Four more ways to use it
+
+**Compare two openings for the same clip**
+
+> Watch the first three seconds muted. Use the [opening guide](references/openings.md) to draft ten lines and pick two that fit the footage. Show the first frame and payoff time for each. Keep the rest of the edit fixed.
 
 **Turn a long take into a 15-second story**
 

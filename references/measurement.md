@@ -27,3 +27,14 @@ Leave rates unavailable if either input is absent or reach is zero. Never infer 
 High skips suggest a clearer first frame. Good hold with few sends suggests a more specific payoff. Strong discovery with few follows suggests a clearer series promise. A late prompt warrants checking retention at that frame. Average watch alone cannot establish exposure.
 
 After a standout, draft five variations and try the best two on fresh material. Review a run of comparable posts before changing the format. Save a dated observation, its limitations, a hypothesis, one change and the next review time. Preserve the original readings.
+
+## Keep a trial's audience changes visible
+
+[Meta's Trial Reels guide](https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best/) describes an initial check around 24 hours and optional automatic sharing based on views in the first 72 hours. Check the actual setting before posting. A 72-hour window does not tell you when or whether sharing occurred.
+
+1. Record the audience, auto-share setting and snapshot time at each reading. Capture the last trial-only snapshot before a manual switch when possible.
+2. If distribution expands, record the switch time if known. Label later cumulative totals as mixed. Exclude them from trial-only comparisons. If the switch time is unknown, keep it unknown.
+3. For an opening test, copy the metric label and definition shown in [Edits](https://about.fb.com/news/2025/04/introducing-edits-streamlined-video-creation-app/) or Insights. Compare skip rates only when the definitions match. A drop before the demo suggests testing an earlier demo.
+4. Link the raw readings in a dated decision note. Record what changed, what remains uncertain and one change for the next edit. Read that note before choosing the next opening.
+
+Example: A has 12 sends from 600 accounts reached while still in trial. B has 30 sends from 2,000 reached after wider sharing. The rates are 20 and 15 per 1,000 respectively. Leave the winner undecided because the audiences differ.

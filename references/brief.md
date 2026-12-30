@@ -35,4 +35,6 @@ Use half-open frame ranges. At 30 fps, frames 0–89 cover the first three secon
 | Post | Date and zone | Mode | Age | Source | Views | Reach | Non-follower reach | Hold or skips | Watch | Sends or shares | Saves | Follows | Hypothesis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
+Record opening ID, exact wording, first frame and payoff time. For trials, include auto-share status, any audience switch time and whether each reading covers trial-only or mixed distribution.
+
 Keep raw readings and a short dated decision summary. Use unavailable for missing readings.
