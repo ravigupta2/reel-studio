@@ -6,7 +6,7 @@ Bring a raw clip, a rough idea or a creator’s Reel you want to study. Reel Stu
 
 Use it with **Claude Code, Codex, ChatGPT or another AI assistant**. Agents with shell access can run the included tools. In a chat-only assistant, use the guides to plan your edit and run the commands locally.
 
-[Install](#install) · [Try the demo](#try-it-locally) · [Reverse-engineer a Reel](#reverse-engineer-a-reel) · [Explore the tools](#whats-inside)
+[Install in Claude](#claude-web-and-desktop) · [Claude Code](#claude-code-plugin) · [Codex](#codex) · [Try the demo](#try-it-locally) · [Reverse-engineer a Reel](#reverse-engineer-a-reel) · [Explore the tools](#whats-inside)
 
 [![Four frames from a Reel Studio motion demo. A yellow circle shrinks, returns to full size and triggers a sound cue at three seconds.](examples/preview-sheet.png)](examples/sample.mp4)
 
@@ -23,13 +23,20 @@ Use it with **Claude Code, Codex, ChatGPT or another AI assistant**. Agents with
 
 ## Install
 
-The skill is a folder of plain Markdown guides and Python scripts. Pick one installation route. Start a fresh session after installing.
+Choose one installation method. If you already have the standalone skill, disable it before enabling the plugin.
 
-### Codex
+### Claude web and desktop
 
-```sh
-git clone https://github.com/ravigupta2/reel-studio.git ~/.agents/skills/reel-studio
-```
+1. Open [Plugins](https://claude.ai/plugins) in Claude.
+2. Select **Add → Add marketplace → Add from a repository**.
+3. Paste `ravigupta2/reel-studio` and add the marketplace.
+4. Open **ravigupta2-tools**, select **Reel Studio** and click **Install**.
+
+Start a new chat and try this prompt.
+
+> Use Reel Studio to plan a 15-second vertical video of my morning coffee routine. Give me a shot list, timing and sound cues.
+
+If your organization restricts marketplaces, ask an admin to allow this repository. For hands-on editing with the Python scripts, see [local setup](#try-it-locally).
 
 ### Claude Code plugin
 
@@ -44,12 +51,16 @@ To receive updates, open `/plugin`, select **Marketplaces → ravigupta2-tools**
 
 The marketplace and plugin share this repository's root. Each commit on the default branch can supply a new version. Keep the version field out of both manifests so Claude Code can use the Git revision. See [Claude Code plugin updates](https://code.claude.com/docs/en/plugins/install#turn-auto-update-on-or-off-for-a-marketplace).
 
-If you previously installed the standalone skill, disable that copy before enabling the plugin.
-
 ### Claude Code standalone skill (manual updates)
 
 ```sh
 git clone https://github.com/ravigupta2/reel-studio.git ~/.claude/skills/reel-studio
+```
+
+### Codex
+
+```sh
+git clone https://github.com/ravigupta2/reel-studio.git ~/.agents/skills/reel-studio
 ```
 
 ### Other agents and ChatGPT
