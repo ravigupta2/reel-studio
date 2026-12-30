@@ -160,3 +160,5 @@ The local workflow was tested on macOS with a fresh Python environment. The vide
 ## License
 
 [MIT](LICENSE)
+
+[Privacy policy](PRIVACY.md)
