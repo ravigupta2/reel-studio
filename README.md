@@ -103,7 +103,13 @@ Then give your agent this brief.
 
 [Full reference workflow](references/reference-video.md)
 
-## Four more ways to use it
+## Five more ways to use it
+
+**Turn a folder of clips into a story**
+
+> Group my clips by what they show. Give me two ways to start, identify the ending each would need and build a timed sequence from the one I can finish with this footage.
+
+[See a 12-second match cut worked out shot by shot](references/beats.md).
 
 **Compare two openings for the same clip**
 
