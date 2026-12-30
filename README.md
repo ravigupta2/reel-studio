@@ -1,3 +1,6 @@
+<img src=".claude-plugin/icon.png" width="88" height="88" alt="Reel Studio icon">
+
+
 # Reel Studio
 
 **Your all-in-one AI workspace for video editing, reverse-engineering Reels, motion graphics, sound design and publishing.**

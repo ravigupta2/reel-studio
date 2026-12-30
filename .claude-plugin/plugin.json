@@ -8,6 +8,7 @@
   "homepage": "https://github.com/ravigupta2/reel-studio#readme",
   "repository": "https://github.com/ravigupta2/reel-studio",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": ["video-editing", "reels", "motion-graphics", "ffmpeg", "sound-design"],
   "skills": ["./"]
 }
