@@ -1,0 +1,14 @@
+{
+  "name": "ravigupta2-tools",
+  "metadata": {"description": "Reel Studio tools for video editing, motion graphics and sound design."},
+  "owner": {
+    "name": "Ravi Gupta"
+  },
+  "plugins": [
+    {
+      "name": "reel-studio",
+      "source": "./",
+      "description": "Edit vertical videos, break down reference Reels, design motion and sound, and check finished exports."
+    }
+  ]
+}

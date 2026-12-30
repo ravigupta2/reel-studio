@@ -31,7 +31,22 @@ The skill is a folder of plain Markdown guides and Python scripts. Pick one inst
 git clone https://github.com/ravigupta2/reel-studio.git ~/.agents/skills/reel-studio
 ```
 
-### Claude Code
+### Claude Code plugin
+
+Run these commands inside Claude Code to install directly from this repository.
+
+```text
+/plugin marketplace add ravigupta2/reel-studio
+/plugin install reel-studio@ravigupta2-tools
+```
+
+To receive updates, open `/plugin`, select **Marketplaces → ravigupta2-tools** and enable **Auto-update**. Claude Code checks for updates after startup. Run `/reload-plugins` after an update finishes or start a new session to load it.
+
+The marketplace and plugin share this repository's root. Each commit on the default branch can supply a new version. Keep the version field out of both manifests so Claude Code can use the Git revision. See [Claude Code plugin updates](https://code.claude.com/docs/en/plugins/install#turn-auto-update-on-or-off-for-a-marketplace).
+
+If you previously installed the standalone skill, disable that copy before enabling the plugin.
+
+### Claude Code standalone skill (manual updates)
 
 ```sh
 git clone https://github.com/ravigupta2/reel-studio.git ~/.claude/skills/reel-studio
@@ -116,3 +131,7 @@ The included scripts handle video analysis, a motion demo, timed sound mixing an
 The local workflow was tested on macOS with a fresh Python environment. The video breakdown detected a known cut at exactly one second and returned zero cuts for continuous motion. Silent and existing-audio mixes passed full decode. The export checker rejected an unexpected audio track.
 
 [See the test scope and optional integration checks](references/verification.md)
+
+## License
+
+[MIT](LICENSE)

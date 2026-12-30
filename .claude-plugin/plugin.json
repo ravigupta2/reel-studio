@@ -1,0 +1,13 @@
+{
+  "name": "reel-studio",
+  "description": "Plan and edit original short videos, analyze reference footage, design motion and sound, and verify exports.",
+  "author": {
+    "name": "Ravi Gupta",
+    "url": "https://github.com/ravigupta2"
+  },
+  "homepage": "https://github.com/ravigupta2/reel-studio#readme",
+  "repository": "https://github.com/ravigupta2/reel-studio",
+  "license": "MIT",
+  "keywords": ["video-editing", "reels", "motion-graphics", "ffmpeg", "sound-design"],
+  "skills": ["./"]
+}
