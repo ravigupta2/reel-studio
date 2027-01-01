@@ -21,6 +21,7 @@ Use it with **Claude Code, Codex, ChatGPT or another AI assistant**. Agents with
 - **Edit raw footage.** Choose the strongest take, trim dead space, reframe for vertical video, match cuts to gestures and keep dialogue in sync.
 - **Reverse-engineer a creator’s Reel.** Map the opening, cuts, camera moves, transitions, typography, sound cues and payoff. Turn those observations into a new edit using your own material.
 - **Animate a story.** Build kinetic captions, layered photos, illustrated scenes, product demos and 3D shots. Try 20 effects, including title orbits, zoom-throughs, ribbon wraps and text behind a presenter.
+- **[Make a voxel song reel](references/voxel.md).** Generate an eight-shot timeline, sync words to music and finish with a heart reveal and an optional comment prompt.
 - **Design the sound.** Plan narration, music, ambience and effects. Place a sound on a specific frame, preserve the existing audio and check the final mix.
 - **Prepare the post.** Make a cover, caption, alt text and companion carousel. Review the crop, rights, sound, audience and publishing settings. Publish through an authorized connection or finish in your app.
 - **Learn from the result.** Compare opening variants at the same age. Use reach, shares, retention and attributed follows to decide what to test next.
